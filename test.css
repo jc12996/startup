@@ -1,0 +1,35 @@
+.top-navigation {
+	display: flex;
+	justify-content: space-between;
+	.img-logo {
+		width: 5em;
+		height: 5em;
+	}
+	padding-top: 8px;
+	.nav-links > button {
+		color: #2aaede;
+		border-radius: 8px;
+	}
+	align-items: center;
+}
+
+.left-side-navigation {
+	display: flex;
+	@media (max-width: 500px) {
+		display: none;
+	}
+	flex-direction: column;
+	row-gap: 8px;
+}
+
+.main-content-holde {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.navigations-with-content {
+	display: flex;
+	justify-content: space-between;
+}
